@@ -1,0 +1,29 @@
+# Generated data — regenerate with: python src/run_pipeline.py
+data/raw/*.csv
+data/GaitMotion/
+
+# Large derived files — regenerate with --skip-gen flag
+results/feature_matrix.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Environments
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1082 @@
+[
+  {
+    "subject_id": 0,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 1,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 2,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 3,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 4,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 5,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 6,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 7,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 8,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 9,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 10,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 11,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 12,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 13,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 14,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 15,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 16,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 17,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 18,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 19,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 20,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 21,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 22,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 23,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 24,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 25,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 26,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 27,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 28,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 29,
+    "gait_class": "healthy",
+    "cadence_spm": 110.0,
+    "stride_asym_gt": 0.02,
+    "double_support_pct": 0.12,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 30,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 31,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 32,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 33,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 34,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 35,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 36,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 37,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 38,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 39,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 40,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 41,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 42,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 43,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 44,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 45,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 46,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 47,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 48,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 49,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 50,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 51,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 52,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 53,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 54,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 55,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 56,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 57,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 58,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 59,
+    "gait_class": "hemiplegic_cp",
+    "cadence_spm": 95.0,
+    "stride_asym_gt": 0.25,
+    "double_support_pct": 0.22,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 60,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 61,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 62,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 63,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 64,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 65,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 66,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 67,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 68,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 69,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 70,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 71,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 72,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 73,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 74,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 75,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 76,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 77,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 78,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 79,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 80,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 81,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 82,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 83,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 84,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 85,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 86,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 87,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 88,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 89,
+    "gait_class": "diplegic_cp",
+    "cadence_spm": 85.0,
+    "stride_asym_gt": 0.1,
+    "double_support_pct": 0.3,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 90,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 91,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 92,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 93,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 94,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 95,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 96,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 97,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 98,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 99,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 100,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 101,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 102,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 103,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 104,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 105,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 106,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 107,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 108,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 109,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 110,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 111,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 112,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 113,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 114,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 115,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 116,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 117,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 118,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  },
+  {
+    "subject_id": 119,
+    "gait_class": "ataxic_cp",
+    "cadence_spm": 78.0,
+    "stride_asym_gt": 0.18,
+    "double_support_pct": 0.35,
+    "duration_s": 60,
+    "sample_rate": 100
+  }
+]

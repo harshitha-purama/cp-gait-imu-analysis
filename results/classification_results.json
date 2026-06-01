@@ -1,0 +1,24 @@
+{
+  "RandomForest": {
+    "mean_accuracy": 1.0,
+    "std_accuracy": 0.0,
+    "roc_auc": 1.0,
+    "per_class_f1": {
+      "ataxic_cp": 1.0,
+      "diplegic_cp": 1.0,
+      "healthy": 1.0,
+      "hemiplegic_cp": 1.0
+    }
+  },
+  "LinearSVM": {
+    "mean_accuracy": 1.0,
+    "std_accuracy": 0.0,
+    "roc_auc": 1.0,
+    "per_class_f1": {
+      "ataxic_cp": 1.0,
+      "diplegic_cp": 1.0,
+      "healthy": 1.0,
+      "hemiplegic_cp": 1.0
+    }
+  }
+}
