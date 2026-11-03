@@ -1,4 +1,6 @@
-# Wearable IMU Gait Analysis for Cerebral Palsy Movement Classification
+# IMU Gait Analysis Pipeline for Cerebral Palsy (synthetic data)
+
+> **All data here is simulated.** No participant was recorded. The pipeline is a tested scaffold, and its classification results say nothing about real patients.
 
 End-to-end pipeline for classifying pathological gait patterns from bilateral ankle-worn IMU sensors (accelerometer + gyroscope), with a focus on Cerebral Palsy sub-types.
 
@@ -17,7 +19,7 @@ Raw IMU data  →  Butterworth filter  →  Feature extraction  →  LOSO classi
 | Signal processing | `src/signal_processing.py` | Butterworth LP filter, gravity removal, SMV, windowing |
 | Feature extraction | `src/feature_extraction.py` | 117 features: time-domain, frequency-domain, CP-specific |
 | Classification | `src/classifier.py` | Leave-One-Subject-Out cross-validation |
-| Visualisation | `src/visualisation.py` | 7 publication-quality figures |
+| Visualisation | `src/visualisation.py` | 7 figures |
 
 ## Gait Classes
 
@@ -49,17 +51,17 @@ Raw IMU data  →  Butterworth filter  →  Feature extraction  →  LOSO classi
 | Random Forest | 100% ± 0% | 1.0000 |
 | Linear SVM | 100% ± 0% | 1.0000 |
 
-> **Note:** Results are on synthetic data where class differences are ground-truth encoded. On real clinical IMU data, expect 85–95% accuracy with this feature set.
+> **Note:** 100% is expected, not an achievement. The generator gives each class different parameters, so this only checks that the code runs and that features separate what was built to be separate. It predicts nothing about real IMU data.
 
 ## Output Figures
 
 | Figure | Content |
 |--------|---------|
-| `01_raw_vs_filtered.png` | Butterworth filter effect on Z-axis acceleration |
+| `01_raw_vs_filtered_s5.png` | Butterworth filter effect on Z-axis acceleration |
 | `02_smv_per_class.png` | Signal Magnitude Vector across 4 gait types |
 | `03_cp_feature_distributions.png` | Violin plots — cadence, asymmetry, double support time |
 | `04_confusion_matrices.png` | Per-model normalised confusion matrices |
-| `05_feature_importance.png` | RF + GB feature importance ranking |
+| `05_feature_importance.png` | Feature importance ranking |
 | `06_loso_accuracy.png` | Per-fold accuracy distribution (boxplot) |
 | `07_symmetry_radar.png` | Radar chart comparing all 4 gait classes |
 
